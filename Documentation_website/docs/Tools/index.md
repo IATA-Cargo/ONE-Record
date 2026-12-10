@@ -41,3 +41,11 @@ NE:ONE an open-source, free-to-use ONE Record server software package that facil
 We rely also on third party tools that are usually open-source and are a great fit for our needs.
 
 - `Protege` is an open-source ontology editor published by Stanford University: [https://protege.stanford.edu/](https://protege.stanford.edu/).
+
+# Community tools
+
+Tools built and maintained by members of the ONE Record community. They are not developed, maintained or endorsed by IATA.
+
+## ONE Record conformance
+
+An open conformance test suite for the ONE Record API 2.3.0. Every normative (RFC 2119) sentence of the specification is a catalog entry with its verbatim quote and a link to its line, and the report shows per requirement whether a node passed, failed or is not tested yet, with the HTTP exchange behind each result. It is MIT-licensed and runs against any ONE Record server configured with one YAML file. More information on the [GitHub repository](https://github.com/zabidok/one-record-conformance).
